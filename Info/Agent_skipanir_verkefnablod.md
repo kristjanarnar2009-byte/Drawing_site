@@ -26,11 +26,11 @@
 
 **Hvað á agentinn nákvæmlega að gera? Skiptu stórum verkum niður.**
 
-1. [First á að búa til heimasíðuna sem er aðalsíðan. Það hefur líka Síu, og þegar maður ýttir á Síuna á það að sýnir þrjá takka. Efsti takkin heitir heim, miðju takkin heitir Library og neðsti takkin heitir Settings. Það er add kassi sem á að ýtta á til að geta teiknað. Neðst á hemasíðuna er hægt að sjá Comments hjá öðru fólki og líka hægt að skrifa sitt eigið comment. Efst í hægra horninu verður profile mynd af sér sjálfum.]
+1. [Áður en maður sér heimasíðuna þá á maður first að skrá sig inn með gmail og password. Eftir innskráninguna fer maður á heimasíðuna. Það er Sía sem er efst í vinstra hörninu sem er hnappur, og þegar maður ýttir á Síuna á það að sýnir þrjá takka. Efsti takkin heitir heim, miðju takkin heitir Library og neðsti takkin heitir Settings. Það er add kassi og það virkar þannig að þegar er ýtt á það mun vera hægt að byrja að teikna. Neðst á hemasíðuna er hægt að sjá Comments hjá öðru fólki og líka hægt að skrifa sitt eigið comment.]
 
-2. [Þegar ýtt er á Library takkan fer maður í library-ið sitt. Þar eru alla myndirnar geymdar sem maður hefur gert á öruggum stað. Efst í hægra horninu er þar sem profile ið sitt er. Efst í vinstra horninu verða tveir takkar, hinn heitir heim og tekur man aftur á aðalsíðuna og takkin sem er fyrir hliðina heitir settings og tekkur man í settings.]
+2. [Þegar ýtt er á Library takkan fer maður í library-ið sitt. Þar inni eru allar teikningarnar sem maður hefur gert geymdar. Efst í hægra horninu er profile-ið mans staðsett. Efst í vinstra horninu verða tveir takkar, hinn heitir heim og tekur man aftur á Heimasíðuna og takkin sem er fyrir hliðina heitir settings og tekur man í settings. Library-ið verður til þegar er búið að save teikninguna sína.]
 
-3. []
+3. [Settings takkin fer man í settings gluggan. Í glugganum er hægt að breyta marga hluti eins og apperance, profile-ið sitt, security og fleiri.]
 
 ## 05. Umfang (Scope)
 
@@ -44,7 +44,7 @@
 
 **Hvað á agentinn EKKI að breyta eða gera?**
 
-- [Þú mátt ekki fara í aðrar möppur eða skrár. Ekki færa neinu og ekki heldur eyða neinu. Þú mátt heldur ekki breyta neinu eða að fara í kerfið á tölvunni minni. Ekki heldur búa til ný skjöl og heldur ekki að fara á netið.]
+- [Þú mátt ekki fara í aðrar möppur eða skrár. Ekki færa neinu og ekki heldur eyða neinu. Þú mátt heldur ekki breyta neinu eða að fara í kerfið á tölvunni minni.]
 
 ## 07. Kröfur og takmarkanir (Constraints)
 
@@ -56,22 +56,22 @@
 
 **Sýnileg og mælanleg skilyrði. Hvert skilyrði þarf að vera prófanlegt.**
 
-- [ ] AC-01: [Það er hægt að reloada Page-ið ef það koma upp villur eða errors svo að það gæti lagast.þ]
-- [ ] AC-02: [Það er hægt að eyða Commentinn sinn og það er líka hægt að editað commentin sinn]
-- [ ] AC-03: [Notendur munu geta breytt suma hluti in á settings.]
+- AC-01: [Það er hægt að reloada Page-ið ef það koma upp villu skilaboð eða errors svo að það gæti lagast. Ef aþð virkar ekki mun vera hægt að senda tilkyningu.]
+- AC-02: [Notandin getur breytt og eytt sini eigin athugarsemdir; breytingin birtist efir vistun]
+- AC-03: [Notendur munu geta breytt suma hluti eins og ljós eða dökkt útlit í settings eftir endurhleðslu.]
 
 ## 09. Prófanir og staðfesting (Verification)
 
 **Hvernig á að prófa að niðurstaðan uppfylli skilyrðin?**
 
-- [ ] [Mig langar að það athugar hvort það mættir requirementinn]
-- [ ] [Prófun og vænt niðurstaða]
+- [Mig langar að það athugar hvort það mættir requirementinn]
+- [Það þarf að prófa Skráninguna]
 
 ## 10. Heimildir og viðmið (References)
 
 **Hvaða skjöl, dæmi eða núverandi kóða á agentinn að fylgja?**
 
-- [Skrá, hlekkur eða viðmið]
+- [Wireframeið sem agentinn á að fylgja heitir wireframe_drawing.jpg, og það er staðset í Drawing/Info möppuni.]
 
 ---
 
@@ -79,8 +79,8 @@
 
 **Á að greina fyrst, leggja fram áætlun, innleiða svo og prófa?**
 
-1. [T.d. skoða núverandi stöðu]
-2. [T.d. leggja fram stutta áætlun]
+1. [First þarf að fara yfir hvað virkar og hvað er hægt að laga.]
+2. [Næst á það að greina hvort það séu einhverjar villur.]
 3. [T.d. vinna í samþykktum áföngum]
 4. [T.d. prófa og yfirfara]
 
@@ -89,17 +89,17 @@
 **Hvað má agentinn gera sjálfur? Hvenær þarf að spyrja fyrst?**
 
 **Agentinn má:**
-- [Leyfð aðgerð]
+- [Agentinn má vinna frá upphafi til enda.]
 
 **Agentinn verður að spyrja áður en hann:**
-- [Aðgerð sem krefst samþykkis]
+- [Agentinn verður að spyrja hvort það eigi að halda áfram eða einhvað.]
 
 ## 13. Afhending (Deliverables)
 
 **Hvaða skrár, virkni, skjöl eða niðurstöður eiga að liggja fyrir?**
 
-- [ ] [Afhending 1]
-- [ ] [Afhending 2]
+- [Afhending 1]
+- [Afhending 2]
 
 ## 14. Skýrslugjöf (Reporting)
 
@@ -114,8 +114,8 @@
 
 **Hvenær á agentinn að stoppa og biðja um ákvörðun?**
 
-- [Áhætta eða óvissa]
-- [Skýrt skilyrði fyrir því að stöðva vinnu]
+- [Þegar það er agentinn er óviss um einhvað.]
+- []
 
 ---
 

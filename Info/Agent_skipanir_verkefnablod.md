@@ -44,7 +44,7 @@
 
 **Hvað á agentinn EKKI að breyta eða gera?**
 
-- [Þú mátt ekki fara í aðrar möppur eða skrár. Ekki færa neinu og ekki heldur eyða neinu. Þú mátt heldur ekki breyta neinu eða að fara í kerfið á tölvunni minni.]
+- [Þú mátt ekki fara í aðrar möppur eða skrár. Ekki færa neinu og ekki heldur eyða neinu. Þú mátt heldur ekki breyta neinu.]
 
 ## 07. Kröfur og takmarkanir (Constraints)
 
@@ -65,7 +65,7 @@
 **Hvernig á að prófa að niðurstaðan uppfylli skilyrðin?**
 
 - [Mig langar að það athugar hvort það mættir requirementinn]
-- [Það þarf að prófa Skráninguna]
+- [Það þarf að prófa Innskráninguna]
 
 ## 10. Heimildir og viðmið (References)
 
@@ -79,10 +79,10 @@
 
 **Á að greina fyrst, leggja fram áætlun, innleiða svo og prófa?**
 
-1. [First þarf að fara yfir hvað virkar og hvað er hægt að laga.]
+1. [First þarf að fara yfir allt.]
 2. [Næst á það að greina hvort það séu einhverjar villur.]
-3. [T.d. vinna í samþykktum áföngum]
-4. [T.d. prófa og yfirfara]
+3. [Þriðja er að Gá hvað virkar og hvað virkar ekki.]
+4. []
 
 ## 12. Heimildir og ákvörðunarmörk (Permissions)
 
@@ -98,24 +98,20 @@
 
 **Hvaða skrár, virkni, skjöl eða niðurstöður eiga að liggja fyrir?**
 
-- [Afhending 1]
-- [Afhending 2]
+- [Tilbúið til þess að setja í nútíma vefforritunar vinnu.]
 
 ## 14. Skýrslugjöf (Reporting)
 
 **Hvað á lokasvarið að segja: breytingar, prófanir, vandamál, næstu skref?**
 
-- [ ] Hvað var gert og hvaða skrám var breytt?
-- [ ] Hvaða prófanir voru framkvæmdar og hverjar voru niðurstöðurnar?
-- [ ] Hvað tókst ekki eða er enn óljóst?
-- [ ] Hvað ætti að gera næst?
+- [Ég vill fá skýrslu um verkefnið það sem Agentinn gerði.]
+
 
 ## 15. Óvissa, áhætta og stöðvunarskilyrði (Risks / Stop Conditions)
 
 **Hvenær á agentinn að stoppa og biðja um ákvörðun?**
 
-- [Þegar það er agentinn er óviss um einhvað.]
-- []
+- [Þegar það er agentinn er óviss um einhvað og það á að stopa ef það er einhvað að.]
 
 ---
 

@@ -20,13 +20,13 @@
 
 **Hvað þarf agentinn að vita um verkefnið, notendur eða kerfið?**
 
-> [Verkefnið er að gera Teikni vefsíðu. Það er sía sem hefur þrjá texta sem fer man á öðruvísi glugga. Textarnir eru Heim, Library og Settings, Öll þrjú gera öðruvísi hluti. Heim takkinn fer á aðalsíðuna, Library takkinn sínir Library mans og settings takkin sínir settings svo að maður getur breyt ákveðna hluti. Sá Notendur sem nota vefsíðuna eru þeir sem elska að teikna eða einhvað.]
+> [Verkefnið er að gera Teikni vefsíðu. Það er sía sem hefur þrjá texta sem fer man á öðruvísi glugga. Textarnir eru Heim, Library og Settings, Öll þrjú gera öðruvísi hluti. Heim takkinn fer á heimasíðuna, Library takkinn sínir Library mans og settings takkin sínir settings svo að maður getur breyt ákveðna hluti. En áður en maður getur farið að teikna þá þarf fyrst að gera innskráningu Sá Notendur sem nota vefsíðuna eru þeir sem elska að teikna eða einhvað.]
 
 ## 04. Verkefnislýsing (Task Description)
 
 **Hvað á agentinn nákvæmlega að gera? Skiptu stórum verkum niður.**
 
-1. [Áður en maður sér heimasíðuna þá á maður first að skrá sig inn með gmail og password. Eftir innskráninguna fer maður á heimasíðuna. Það er Sía sem er efst í vinstra hörninu sem er hnappur, og þegar maður ýttir á Síuna á það að sýnir þrjá takka. Efsti takkin heitir heim, miðju takkin heitir Library og neðsti takkin heitir Settings. Það er add kassi og það virkar þannig að þegar er ýtt á það mun vera hægt að byrja að teikna. Neðst á hemasíðuna er hægt að sjá Comments hjá öðru fólki og líka hægt að skrifa sitt eigið comment.]
+1. [Áður en maður sér heimasíðuna þá á maður first að skrá sig inn með gmail og password eða bara að nota google innskráningu. Eftir innskráninguna fer maður á heimasíðuna. Það er Sía sem er efst í vinstra hörninu sem er hnappur, og þegar maður ýttir á Síuna á það að sýnir þrjá takka. Efsti takkin heitir heim, miðju takkin heitir Library og neðsti takkin heitir Settings. Það er add kassi og það virkar þannig að þegar er ýtt á það mun vera hægt að byrja að teikna. Neðst á hemasíðuna er hægt að sjá Comments hjá öðru fólki og líka hægt að skrifa sitt eigið comment.]
 
 2. [Þegar ýtt er á Library takkan fer maður í library-ið sitt. Þar inni eru allar teikningarnar sem maður hefur gert geymdar. Efst í hægra horninu er profile-ið mans staðsett. Efst í vinstra horninu verða tveir takkar, hinn heitir heim og tekur man aftur á Heimasíðuna og takkin sem er fyrir hliðina heitir settings og tekur man í settings. Library-ið verður til þegar er búið að save teikninguna sína.]
 
@@ -44,7 +44,7 @@
 
 **Hvað á agentinn EKKI að breyta eða gera?**
 
-- [Þú mátt ekki fara í aðrar möppur eða skrár. Ekki færa neinu og ekki heldur eyða neinu. Þú mátt heldur ekki breyta neinu.]
+- [Þú mátt ekki fara í aðrar möppur eða skrár. Ekki færa neinu og ekki heldur eyða neinu. Má ekki breyta það mikið í skjalinu.]
 
 ## 07. Kröfur og takmarkanir (Constraints)
 
@@ -57,7 +57,7 @@
 **Sýnileg og mælanleg skilyrði. Hvert skilyrði þarf að vera prófanlegt.**
 
 - AC-01: [Það er hægt að reloada Page-ið ef það koma upp villu skilaboð eða errors svo að það gæti lagast. Ef aþð virkar ekki mun vera hægt að senda tilkyningu.]
-- AC-02: [Notandin getur breytt og eytt sini eigin athugarsemdir; breytingin birtist efir vistun]
+- AC-02: [Notandin getur breytt og eytt sini eigin athugarsemdir; breytingin birtist efir vistun sem er hægt að gera inná settings]
 - AC-03: [Notendur munu geta breytt suma hluti eins og ljós eða dökkt útlit í settings eftir endurhleðslu.]
 
 ## 09. Prófanir og staðfesting (Verification)
@@ -65,7 +65,7 @@
 **Hvernig á að prófa að niðurstaðan uppfylli skilyrðin?**
 
 - [Mig langar að það athugar hvort það mættir requirementinn]
-- [Það þarf að prófa Innskráninguna]
+- [Það þarf að prófa Innskráninguna eins og hvort að það sé búið að skrá sig inn.]
 
 ## 10. Heimildir og viðmið (References)
 
@@ -82,7 +82,6 @@
 1. [First þarf að fara yfir allt.]
 2. [Næst á það að greina hvort það séu einhverjar villur.]
 3. [Þriðja er að Gá hvað virkar og hvað virkar ekki.]
-4. []
 
 ## 12. Heimildir og ákvörðunarmörk (Permissions)
 
